@@ -1,0 +1,1 @@
+default-src 'self'; script-src 'nonce-9f8a7b6c5d4e3f2a1b0c' 'strict-dynamic'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests

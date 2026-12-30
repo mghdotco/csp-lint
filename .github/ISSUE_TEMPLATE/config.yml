@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerabilities
+    url: https://github.com/mghdotco/csp-lint/security/advisories/new
+    about: Please report security issues privately using GitHub Security Advisories.
+  - name: MGH.CO Homepage
+    url: https://mghdotco.ir
+    about: Learn more about MGH.CO open-source web engineering tools.

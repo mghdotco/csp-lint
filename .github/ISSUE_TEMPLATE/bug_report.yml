@@ -1,0 +1,30 @@
+name: Bug Report
+description: Report a parsing bug, false positive/negative, or CLI crash in csp-lint
+labels: ["bug"]
+body:
+  - type: textarea
+    id: policy
+    attributes:
+      label: Sample CSP Policy
+      description: Provide the minimal CSP header string that triggers the issue
+      placeholder: "default-src 'self'; script-src 'unsafe-inline'"
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command Executed
+      placeholder: "csp-lint --strict policy.csp"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: csp-lint / Go Version
+      placeholder: "csp-lint v1.0.0 / go1.24"

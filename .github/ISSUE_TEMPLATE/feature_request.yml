@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest a new CSP rule, bypass host, output format, or hardening improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      description: Clearly describe the rule, flag, or feature you would like added
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Use Case / Spec Reference
+      description: Link relevant W3C CSP Level 3, MDN, or security research references
